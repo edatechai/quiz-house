@@ -11,6 +11,7 @@ import { LeaderboardEntry } from '@/lib/features/game/gameSlice';
 interface LeaderboardTableProps {
     data: LeaderboardEntry[];
     isLoading?: boolean;
+    actions?: React.ReactNode;
 }
 
 // Column definitions
@@ -52,7 +53,7 @@ const columns: ColumnDef<LeaderboardEntry>[] = [
     },
 ];
 
-export default function LeaderboardTable({ data, isLoading }: LeaderboardTableProps) {
+export default function LeaderboardTable({ data, isLoading, actions }: LeaderboardTableProps) {
     const table = useReactTable({
         data: data || [],
         columns,
@@ -118,11 +119,11 @@ export default function LeaderboardTable({ data, isLoading }: LeaderboardTablePr
                 </table>
             </div>
 
-            <div className="bg-edat-primary rounded-lg px-4 lg:px-6 py-2 lg:py-3 shadow-md flex-shrink-0">
-                <p className="font-sf-pro text-sm lg:text-base xl:text-lg font-bold text-white">
-                    Machine&apos;s Rationale for Question 7: &quot;Advance Solid State Batteries&quot; - Failed To apply simple Logic
-                </p>
-            </div>
+            {actions && (
+                <div className="flex-shrink-0">
+                    {actions}
+                </div>
+            )}
         </div>
     );
 }
