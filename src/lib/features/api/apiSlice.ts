@@ -2,10 +2,11 @@ import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
 
 export const apiSlice = createApi({
     reducerPath: 'api',
+
     baseQuery: fetchBaseQuery({
         // use remote backend for production 
         //baseUrl: 'https://ai.edatech.ai/quiz',
-        baseUrl: 'https://ai.edatech.ai/quiz/',
+        baseUrl: 'http://192.168.0.10:5000/',
         prepareHeaders: (headers) => {
             return headers;
         },

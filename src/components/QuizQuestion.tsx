@@ -45,7 +45,7 @@ export default function QuizQuestion({
                         </p>
                     </div>
                     <h2 className="text-xl text-edat-dark font-segoe font-semibold">
-                        Edat Quiz Challenge 2026 - Round {roundId?.split('-')[1] || '1'}: Global Innovator
+                        Edat Quiz Challenge 2026 - Round {roundId?.split('-')[1] || '1'}
                     </h2>
                 </header>
 
@@ -55,12 +55,7 @@ export default function QuizQuestion({
                             Question {question.questionNumber}
                         </div>
 
-                        <div className="bg-white text-edat-primary lg:px-6 lg:py-3 p-2.5 lg:text-lg font-segoe rounded-full font-semibold flex items-center gap-2">
-                            <div className="flex items-center justify-center">
-                                <div className="lg:w-10 lg:h-10 w-5 h-5 border-4 border-[#6b6b6b] border-t-[#15B779] rounded-full animate-spin"></div>
-                            </div>
-                            {timeRemaining} Sec
-                        </div>
+
 
 
                         {(() => {
@@ -128,28 +123,7 @@ export default function QuizQuestion({
                         🧪 Bayman&apos;s Analysis
                     </span>
                 </div>
-                <div className="text-center mt-6 flex items-center justify-center gap-2 text-gray-600">
-                    <svg
-                        className="w-5 h-5 animate-spin text-blue-600"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                    >
-                        <circle
-                            className="opacity-25"
-                            cx="12"
-                            cy="12"
-                            r="10"
-                            stroke="currentColor"
-                            strokeWidth="4"
-                        />
-                        <path
-                            className="opacity-75"
-                            fill="currentColor"
-                            d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
-                        />
-                    </svg>
-                    <span className="font-medium">Upcoming Multimedia Question</span>
-                </div>
+
             </div>
         </div>
     );
